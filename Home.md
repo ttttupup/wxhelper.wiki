@@ -59,7 +59,7 @@ sqlite3_close函数特征最明显，直接搜索字符串 "unable to close due 
 ![image](https://user-images.githubusercontent.com/31303661/228404881-0aebe345-94ca-4211-941b-c46e23032617.png)   
 
 这些事当然要先看看官方的解密工具 https://github.com/sqlcipher/sqlcipher-tools , 简单测试了一下，只解密了第一页，应该是后面更新了版本的原因，
-也编译了sqlcipher，不过也没解密成功，因为微信用的是3.40的sqlite,版本不一致。这种体力活，肯定是先搜一搜有现成的工具没有，然后参考了一个博主的python脚本，
+也编译了sqlcipher，不过也没解密成功，因为微信用的是3.40的sqlite,版本不一致。sqlcipher使用的版本是v2.0-statble版本,根据微信里的license，基本上就可以确定。这种体力活，肯定是先搜一搜有现成的工具没有，然后参考了一个博主的python脚本，
 简单修改一下即可。
 ![image](https://user-images.githubusercontent.com/31303661/228407515-545e6b6d-9ee9-409c-adfb-ecdde32b0158.png)
 

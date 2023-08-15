@@ -22,3 +22,7 @@ A: 微信图片为简单的异或编码,可自行解码。或者调用图片解�
 
 ## Q:这个工具可以商用吗？
 A: 不可以。该工具仅进行学习研究使用，下载后请24小时内删除。
+
+## Q:使用vs和vscode构建失败，如何处理？
+A: vs构建cmake参考官方文档：https://learn.microsoft.com/zh-cn/cpp/build/cmake-projects-in-visual-studio?view=msvc-170   
+vscode构建cmake参考官方文档：https://code.visualstudio.com/docs/cpp/config-msvc
